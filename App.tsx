@@ -3,8 +3,12 @@ import { View, Text, StyleSheet } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text style={styles.titulo}>Bienvenidos a mi app</Text>
-      <Text style={styles.subtitulo}>Estoy aprendiendo React Native</Text>
+      <View style={styles.card}>
+        <Text style={styles.titulo}>MI PERFIL</Text>
+        <Text style={styles.dato}>Nombre: Ana Pérez</Text>
+        <Text style={styles.dato}>Curso: Segundo BGU</Text>
+        <Text style={styles.dato}>Especialidad: Desarrollo de Software</Text>
+      </View>
     </View>
   );
 }
@@ -14,18 +18,27 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    padding: 16,
+    backgroundColor: '#F3F4F6',
+    padding: 20,
+  },
+  card: {
+    width: '100%',
+    maxWidth: 380,
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    padding: 20,
+    gap: 10,
   },
   titulo: {
-    color: '#2563EB',        
-    fontSize: 28,            
-    fontFamily: 'serif',     
-    fontWeight: 'bold',      
+    color: '#1D4ED8',        // Color de letra
+    fontSize: 24,            // Tamaño de letra
+    fontFamily: 'serif',     // Tipo de letra
+    fontWeight: 'bold',      // Grosor
+    marginBottom: 6,
   },
-  subtitulo: {
-    color: '#374151',
-    fontSize: 18,
-    fontFamily: 'sans-serif',
-    marginTop: 8,
+  dato: {
+    color: '#111827',        // Color de letra
+    fontSize: 17,            // Tamaño de letra
+    fontFamily: 'sans-serif',// Tipo de letra
   },
 });
