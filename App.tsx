@@ -3,35 +3,38 @@ import { View, Text, Pressable, Alert, StyleSheet } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text style={styles.titulo}>Técnico Salesiano</Text>
-      <Text style={styles.bienvenida}>Bienvenidos, qué bueno tenerlos por acá</Text>
+      <Text style={styles.titulo}>Mi agenda</Text>
+      <Text style={styles.nombre}>Nicolás Bravo</Text>
 
       <View style={styles.menu}>
         <Pressable
           style={styles.boton}
           onPress={() =>
-            Alert.alert('Oferta académica', 'Bachillerato en ciencias y técnico.')
+            Alert.alert('Clases', 'Hoy toca mate a las 8 y redes a las 10.')
           }
         >
-          <Text style={styles.textoBoton}>Oferta académica</Text>
+          <Text style={styles.textoBoton}>Clases</Text>
         </Pressable>
 
         <Pressable
           style={styles.boton}
           onPress={() =>
-            Alert.alert('Horarios', 'Entramos a las 7:00 y salimos a la 1:30.')
+            Alert.alert('Actividades', 'Avanzar el informe y revisar apuntes.')
           }
         >
-          <Text style={styles.textoBoton}>Horarios</Text>
+          <Text style={styles.textoBoton}>Actividades</Text>
         </Pressable>
 
         <Pressable
           style={styles.boton}
           onPress={() =>
-            Alert.alert('Contacto', 'Escríbenos a secretaria@institucion.edu')
+            Alert.alert(
+              'Recordatorios',
+              'Llevar el cargador y no olvidar el almuerzo.'
+            )
           }
         >
-          <Text style={styles.textoBoton}>Contacto</Text>
+          <Text style={styles.textoBoton}>Recordatorios</Text>
         </Pressable>
       </View>
     </View>
@@ -53,12 +56,12 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
     textAlign: 'center',
   },
-  bienvenida: {
-    color: '#334155',         // Color de letra del mensaje
-    fontSize: 17,             // Tamaño de letra del mensaje
-    fontFamily: 'sans-serif', // Tipo de letra del mensaje
+  nombre: {
+    color: '#475569',         // Color de letra del nombre
+    fontSize: 18,             // Tamaño de letra del nombre
+    fontFamily: 'sans-serif', // Tipo de letra del nombre
     textAlign: 'center',
-    marginTop: 6,
+    marginTop: 4,
     marginBottom: 22,
   },
   menu: {
@@ -67,7 +70,7 @@ const styles = StyleSheet.create({
     gap: 12,
   },
   boton: {
-    backgroundColor: '#1D4ED8',
+    backgroundColor: '#2563EB',
     paddingVertical: 12,
     paddingHorizontal: 18,
     borderRadius: 8,
