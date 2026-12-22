@@ -3,29 +3,35 @@ import { View, Text, Pressable, Alert, StyleSheet } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text style={styles.titulo}>EDUAPP</Text>
-      <Text style={styles.subtitulo}>Menú principal</Text>
+      <Text style={styles.titulo}>Técnico Salesiano</Text>
+      <Text style={styles.bienvenida}>Bienvenidos, qué bueno tenerlos por acá</Text>
 
       <View style={styles.menu}>
         <Pressable
           style={styles.boton}
-          onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')}
+          onPress={() =>
+            Alert.alert('Oferta académica', 'Bachillerato en ciencias y técnico.')
+          }
         >
-          <Text style={styles.textoBoton}>Mis cursos</Text>
+          <Text style={styles.textoBoton}>Oferta académica</Text>
         </Pressable>
 
         <Pressable
           style={styles.boton}
-          onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')}
+          onPress={() =>
+            Alert.alert('Horarios', 'Entramos a las 7:00 y salimos a la 1:30.')
+          }
         >
-          <Text style={styles.textoBoton}>Tareas</Text>
+          <Text style={styles.textoBoton}>Horarios</Text>
         </Pressable>
 
         <Pressable
           style={styles.boton}
-          onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')}
+          onPress={() =>
+            Alert.alert('Contacto', 'Escríbenos a secretaria@institucion.edu')
+          }
         >
-          <Text style={styles.textoBoton}>Perfil</Text>
+          <Text style={styles.textoBoton}>Contacto</Text>
         </Pressable>
       </View>
     </View>
@@ -37,28 +43,31 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#F9FAFB',
+    backgroundColor: '#F3F4F6',
     padding: 20,
   },
   titulo: {
-    color: '#1E40AF',         // Color de letra del título
-    fontSize: 30,             // Tamaño de letra del título
+    color: '#0F172A',         // Color de letra del título
+    fontSize: 28,             // Tamaño de letra del título
     fontFamily: 'serif',      // Tipo de letra del título
     fontWeight: 'bold',
+    textAlign: 'center',
   },
-  subtitulo: {
-    color: '#4B5563',         // Color de letra del subtítulo
-    fontSize: 18,             // Tamaño de letra del subtítulo
-    fontFamily: 'sans-serif', // Tipo de letra del subtítulo
-    marginBottom: 20,
+  bienvenida: {
+    color: '#334155',         // Color de letra del mensaje
+    fontSize: 17,             // Tamaño de letra del mensaje
+    fontFamily: 'sans-serif', // Tipo de letra del mensaje
+    textAlign: 'center',
+    marginTop: 6,
+    marginBottom: 22,
   },
   menu: {
     width: '100%',
-    maxWidth: 300,
+    maxWidth: 320,
     gap: 12,
   },
   boton: {
-    backgroundColor: '#2563EB',
+    backgroundColor: '#1D4ED8',
     paddingVertical: 12,
     paddingHorizontal: 18,
     borderRadius: 8,
